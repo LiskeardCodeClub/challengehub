@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Security Questions</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function checkAnswers(event) {
+      event.preventDefault(); // stop normal form submission
+
+      // Collect answers and normalize to lowercase
+      const birthday = document.getElementById("birthday").value.trim().toLowerCase();
+      const pet = document.getElementById("pet").value.trim().toLowerCase();
+      const band = document.getElementById("band").value.trim().toLowerCase();
+      const number = document.getElementById("number").value.trim().toLowerCase();
+      const school = document.getElementById("school").value.trim().toLowerCase();
+      const food = document.getElementById("food").value.trim().toLowerCase();
+      const sport = document.getElementById("sport").value.trim().toLowerCase();
+
+      // Correct answers (also lowercase for comparison)
+      const correct = {
+        birthday: "12/06/2010",
+        pet: "bella",
+        band: "coldplay",
+        number: "7",
+        school: "manchester high",
+        food: "pineapple pizza",
+        sport: "basketball"
+      };
+
+      // Check if all match
+      if (
+        birthday === correct.birthday &&
+        pet === correct.pet &&
+        band === correct.band &&
+        number === correct.number &&
+        school === correct.school &&
+        food === correct.food &&
+        sport === correct.sport
+      ) {
+        window.location.href = "success.html"; // go to success page
+      } else {
+        window.location.href = "failure.html"; // go to failure page
+      }
+    }
+  </script>
+</head>
+<body>
+  <nav>
+    <a href="security.html">Security Questions</a>
+  </nav>
+
+  <h1>Account Recovery – Security Questions</h1>
+  <p>Answer the following questions to prove your identity:</p>
+
+  <form onsubmit="checkAnswers(event)">
+    <label for="birthday">What is your date of birth? <em>dd/mm/yyyy</em></label><br>
+    <input type="text" id="birthday" name="birthday" placeholder="Enter your answer"><br><br>
+
+    <label for="pet">What is the name of your pet?</label><br>
+    <input type="text" id="pet" name="pet" placeholder="Enter your answer"><br><br>
+
+    <label for="band">What is your favorite band?</label><br>
+    <input type="text" id="band" name="band" placeholder="Enter your answer"><br><br>
+
+    <label for="number">What is your lucky number?</label><br>
+    <input type="text" id="number" name="number" placeholder="Enter your answer"><br><br>
+
+    <label for="school">What school do you attend?</label><br>
+    <input type="text" id="school" name="school" placeholder="Enter your answer"><br><br>
+
+    <label for="food">What is your favourite food?</label><br>
+    <input type="text" id="food" name="food" placeholder="Enter your answer"><br><br>
+
+    <label for="food">What is your favourite sport?</label><br>
+    <input type="text" id="sport" name="sport" placeholder="Enter your answer"><br><br>
+
+    <input type="submit" value="Submit Answers">
+  </form>
+
+  <aside class="highlight">
+    <strong>Note:</strong><br>
+    - You can type answers in any case (e.g., “Bella”, “bella”, “BELLA”).<br>
+  </aside>
+</body>
+</html>

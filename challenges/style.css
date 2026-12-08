@@ -1,0 +1,97 @@
+h1 {
+  color: white;
+  text-shadow: 0 0 5px #e31d75, 0 0 10px #e31d75, 0 0 15px #e31d75;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full viewport height */
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+
+  /* ✨ One glowing orb in the top-left corner */
+  background: 
+              radial-gradient(1200px 600px at 70% -100px, rgba(167,139,250,0.25), transparent 60%),
+              radial-gradient(900px 450px at 10% -100px, rgba(34,211,238,0.25), transparent 60%),
+              #0f172a; /* base background */
+  color: white;
+}
+
+header {
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav {
+  background: linear-gradient(to right, #34495e 0%, rgba(34,211,238,0.25), rgba(255, 255, 255, 0) 70%);
+  padding: 0.5rem;
+}
+
+nav a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+}
+
+section {
+  flex: 1;
+  padding: 2rem;
+  text-align: center;
+  color: white;
+}
+
+.section-content {
+  display: inline-block;       /* shrink to fit text */
+  padding: 0 60px;             /* space between text and lines */
+border-left: 12px solid transparent;
+border-right: 12px solid transparent;
+border-image: linear-gradient(to bottom,  rgba(34,211,238,0.25), #22d3ee);
+border-image-slice: 1;
+
+
+}
+
+footer {
+/*	background: linear-gradient(45deg, darkred 20%, crimson, darkorange 60%, gold, bisque);*/
+  background: linear-gradient(to top, #34495e 0%, rgba(255, 255, 255, 0) 100%);
+  padding: 40px;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+.words { 
+    padding: 10px;
+}
+
+.blur-text {
+  filter: blur(5px);          /* Blur the text */
+  transition: filter 0.3s ease;
+}
+
+.blur-text:hover {
+  filter: blur(0);            /* Clear on hover */
+}
+
+a:link {
+  color: #e31d75;
+  background-color: transparent;
+}
+
+a:active {
+  color: #e31d75;
+  background-color: transparent;
+}
+
+a:visited {
+  color: rgba(34,211,238,0.35);
+  background-color: transparent;
+}
+
+a:hover {
+  color: #e31d75;
+  background-color: transparent;
+}

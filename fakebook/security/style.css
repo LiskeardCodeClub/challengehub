@@ -1,0 +1,89 @@
+/* Security Questions form */
+form {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+form label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+
+form input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+form input[type="submit"],
+form button {
+  background-color: #4267B2;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  margin-top: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+form input[type="submit"]:hover,
+form button:hover {
+  background-color: #365899;
+}
+
+/* Success page */
+h1 {
+  margin: 20px;
+}
+
+h1.success {
+  color: #2e7d32; /* green */
+}
+
+p.success {
+  font-size: 1.2em;
+  color: #2e7d32;
+  margin: 20px;
+}
+
+/* Failure page */
+h1.failure {
+  color: #c62828; /* red */
+}
+
+p.failure {
+  font-size: 1.2em;
+  color: #c62828;
+  margin: 20px;
+}
+
+/* Highlight teaching note */
+.highlight {
+  background: #ffefc4;
+  border-left: 5px solid #ffa500;
+  padding: 15px;
+  margin: 20px;
+  border-radius: 6px;
+}
+
+.retry-button {
+  display: inline-block;
+  background-color: #4267B2;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.retry-button:hover {
+  background-color: #365899;
+}
